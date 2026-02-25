@@ -1,0 +1,16 @@
+{
+  "5fdfe8fa-a188-433e-98b8-5a10ca3194fb": {
+    "id": "5fdfe8fa-a188-433e-98b8-5a10ca3194fb",
+    "created_at": "2026-02-24T17:54:56.064189",
+    "updated_at": "2026-02-24T17:54:56.064196",
+    "intent_cluster_id": "d88f94ae-75ec-4ba2-8cde-4ed69504d892",
+    "intent_label": "persuade gently",
+    "definition": "You write with precision. Short sentences. Active voice. No filler.",
+    "exemplar_pair_ids": [
+      "aa683306-26e0-4209-8a45-6e38dc3fb8f4",
+      "92bade07-8435-4d50-9ed3-ab43ba13b7af"
+    ],
+    "pair_count": 2,
+    "version": 1
+  }
+}

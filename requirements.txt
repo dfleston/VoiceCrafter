@@ -1,0 +1,9 @@
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+google-genai>=0.1.0  # Core for Gemini & Embeddings
+
+# Optional — install only what you use
+# openai>=1.0.0
+# requests>=2.31.0   # for Ollama
+# sentence-transformers>=2.2.0 # for Local Embeddings
+# voyageai>=0.0.1    # for Voyage Embeddings

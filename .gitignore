@@ -1,0 +1,5 @@
+# Environment variables
+.env
+
+# Ignored directories
+New set/
